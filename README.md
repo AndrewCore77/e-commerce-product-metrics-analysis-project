@@ -10,7 +10,7 @@
 
 ## Датасет
 
-- Источник: `data/Online Retail.xlsx`
+- Источник: `data/Online Retail.xlsx` ссылка: https://archive.ics.uci.edu/dataset/352/online%2Bretail?utm_source=chatgpt.com
 - Период наблюдений: `2010-12-01 08:26:00` -> `2011-12-09 12:50:00`
 - Исходный объём: `541,909` строк
 
@@ -33,7 +33,6 @@
 ## Структура проекта
 
 - `product_metrics_eda.ipynb` — основной ноутбук
-- `data/Online Retail.xlsx` — исходный Excel-файл
 - `data/customer_metrics.csv` — customer-level метрики и RFM-признаки
 
 
@@ -69,13 +68,6 @@
 - Топ-10% клиентов создают `61.4%` всей выручки.
 - Sensitivity analysis показал, что gross revenue по всем позитивным транзакциям составляет `9,748,131`, а в customer-level сценарии без возвратов — `8,887,209`.
 
-## Что Бы Я Делал Дальше Как Аналитик
-
-- Проверил бы, какие товарные категории сильнее всего ведут клиента ко второму заказу.
-- Разложил бы retention и repeat rate по acquisition source, если бы такой признак был доступен.
-- Построил бы модель propensity-to-repeat на ранних сигналах первого заказа.
-- Проверил бы uplift CRM-коммуникаций по high-value и at-risk сегментам.
-- Добавил бы unit-экономику по странам и ассортиментным группам.
 
 
 
